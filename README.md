@@ -6,7 +6,7 @@ Server logic &nbsp;·&nbsp; Data &nbsp;·&nbsp; UI
 
 <br>
 
-![Discord](https://img.shields.io/badge/Discord-7echo7__-5865F2?style=for-the-badge&logo=discord&logoColor=white)
+![Discord](assets/discord.svg)
 
 <br>
 
