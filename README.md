@@ -14,6 +14,6 @@ I handle everything from the server logic and database work to the NUI players i
 ![Git](https://img.shields.io/badge/Git-1F2937?style=for-the-badge&logo=git&logoColor=F05032)
 <br>
 ![ESX](assets/esx.svg)
-![ox_lib](assets/oxlib.svg)
+![ox_lib](assets/ox.svg)
 
 </div>
