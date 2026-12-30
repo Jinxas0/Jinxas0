@@ -2,7 +2,7 @@
 
 <h3>Solo developer building complete resources</h3>
 
-Server logic &nbsp;·&nbsp; Data &nbsp;·&nbsp; UI
+From server logic and data to the UI.
 
 <br>
 
